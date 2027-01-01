@@ -1,276 +1,181 @@
-<!DOCTYPE html>
-<html class="no-js" lang="en">
-
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>My Portfolio</title>
-	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-	<link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
-    <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/styles.css" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akash Raj | Senior Software Engineer · Applied AI &amp; Backend Systems</title>
+  <meta name="description" content="Akash Raj is a senior software engineer in Bangalore with 5+ years of experience building backend systems, AI chatbots and observability tools.">
+  <link rel="icon" href="images/mark.svg">
+  <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/portfolio.css">
+  <script defer src="js/portfolio.js"></script>
+  <script defer src="js/orbit.js"></script>
 </head>
-
 <body>
-    <div id="mobile-menu-open" class="shadow-large">
-        <i class="fa fa-bars" aria-hidden="true"></i>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M4 1h16q3 0 3 3v16q0 3-3 3H4q-3 0-3-3V4q0-3 3-3Zm.5 8v10.5H8V9ZM6.2 4a1.9 1.9 0 1 0 0 3.8A1.9 1.9 0 0 0 6.2 4ZM10 9v10.5h3.4v-5.6c0-2.9 3.3-3.1 3.3 0v5.6H20V13c0-4.9-4.6-5.2-6.6-2.7V9Z"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.2.8-1.5-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.7.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.1c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#about" aria-label="Akash Raj home">AR<span>.</span></a>
+      <nav aria-label="Main">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#projects">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="button resume" href="Akash_Raj.pdf" download>Resume <svg><use href="#download"/></svg></a>
     </div>
-    <!-- End #mobile-menu-toggle -->
-    <header>
-        <div id="mobile-menu-close">
-            <span>Close</span> <i class="fa fa-times" aria-hidden="true"></i>
+  </header>
+  <main>
+    <section id="about">
+      <div class="wrap hero">
+        <div>
+          <div class="status">Open to opportunities <i></i> Bangalore, India</div>
+          <h1>Akash Raj<span>.</span></h1>
+          <p class="role">Senior Software Engineer</p>
+          <p class="focus">Applied AI &amp; Backend Systems</p>
+          <p class="bio">I built an AI shopping assistant and a tool that summarizes AWS logs to help engineers find bugs faster. My backend work spans payments, real-time data pipelines, and cloud infrastructure.</p>
+          <div class="actions">
+            <a class="button primary" href="mailto:akashraj7713@gmail.com">Get in touch <svg><use href="#arrow"/></svg></a>
+            <a href="https://github.com/akashraj98" aria-label="GitHub"><svg><use href="#github"/></svg></a>
+            <a href="https://www.linkedin.com/in/akashraj98" aria-label="LinkedIn"><svg><use href="#linkedin"/></svg></a>
+          </div>
         </div>
-        <ul id="menu" class="shadow">
-            <li>
-                <a href="#about">About</a>
-            </li>
-            <li>
-                <a href="#experience">Experience</a>
-            </li>
-            <li>
-                <a href="#education">Education</a>
-            </li>
-            <li>
-                <a href="#projects">Projects</a>
-            </li>
-            <li>
-                <a href="#skills">Skills</a>
-            </li>
-            <li>
-                <a href="#contact">Contact</a>
-            </li>
-        </ul>
-    </header>
-    <!-- End header -->
-
-    <div id="lead">
-        <div id="lead-content">
-            <h1>Akash Raj</h1>
-            <h2>Developer |Student </h2>
-            <a href="https://drive.google.com/file/d/19skkwc53y11nZpAW3_zH_rlKUN64KZrf/view?usp=sharing" class="btn-rounded-white">Download Resume</a>
+        <div class="art" aria-hidden="true">
+          <canvas id="orbit" width="1360" height="1200"></canvas>
         </div>
-        <!-- End #lead-content -->
+      </div>
+      <div class="wrap metrics">
+        <div><b>5<span>+</span></b>Years in engineering</div>
+        <div><b>10K<span>+</span></b>Logs processed per second</div>
+        <div><b>67<span>%</span></b>Shorter batch runtime</div>
+        <div><b>15<span>%</span></b>Higher campaign engagement</div>
+      </div>
+    </section>
 
-        <div id="lead-overlay"></div>
+    <section id="projects" class="wrap block">
+      <h2>Selected work<span>.</span></h2>
+      <div class="cards">
+        <article class="featured">
+          <div class="demo chat" aria-hidden="true">
+            <div>Can I return a jacket that doesn’t fit?</div>
+            <div><b>✦</b> Yes, you can return unworn items within 30 days. Keep the tags attached.</div>
+          </div>
+          <div class="label">Saara Inc. · Applied AI</div>
+          <h3>AI shopping assistant</h3>
+          <p>I built the backend for a production chatbot that looks up relevant store information before answering shoppers’ questions.</p>
+          <small>LangChain · Pinecone · OpenAI API</small>
+          <button data-case="shop" hidden>Explore the architecture <svg><use href="#arrow"/></svg></button>
+        </article>
+        <article class="featured">
+          <div class="demo logs" aria-hidden="true">
+            <div><code>10:42:11 &nbsp; GET /orders &nbsp; <em>504</em><br>10:42:13 &nbsp; Retry 1 &nbsp; <em>TIMEOUT</em><br>10:42:16 &nbsp; Retry 2 &nbsp; <em>TIMEOUT</em></code>
+            <div><b>✦ AI summary</b> The orders request timed out twice after the initial gateway error.</div></div>
+          </div>
+          <div class="label">IntegriChain · AI for developers</div>
+          <h3>AWS log summarizer</h3>
+          <p>I built a tool that turns AWS logs into concise summaries so engineers can identify bugs faster during production investigations.</p>
+          <small>AWS · Large language models · Prompt engineering</small>
+          <button data-case="logs" hidden>Explore the workflow <svg><use href="#arrow"/></svg></button>
+        </article>
+        <article>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="4" width="26" height="24" rx="4"/><path d="m9 11 5 5-5 5m8 0h6"/></svg>
+          <h3>Log ingestion system</h3>
+          <p>I built a pipeline that processes over 10,000 logs per second using Kafka, batching, and multiple worker threads. A web interface lets users search the logs in Elasticsearch.</p>
+          <small>Python · Kafka · Elasticsearch · Bootstrap</small>
+        </article>
+        <article>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="18" r="11"/><path d="M13 3h6m-3 0v4m0 11 4-5m4-3 3-3"/></svg>
+          <h3>2min Forge</h3>
+          <p>I built an iOS and Android app that uses AI to turn a daily habit goal into a two-minute routine. A countdown timer guides users through each session.</p>
+          <small>React Native · Generative AI</small>
+        </article>
+      </div>
+    </section>
 
-        <div id="lead-down">
-            <span>
-                <i class="fa fa-chevron-down" aria-hidden="true"></i>
-            </span>
-        </div>
-        <!-- End #lead-down -->
-    </div>
-    <!-- End #lead -->
+    <section id="experience" class="wrap block">
+      <div class="heading">
+        <h2>Experience<span>.</span></h2>
+        <button hidden>Expand all</button>
+      </div>
+      <details open>
+        <summary><b class="logo aziro">A</b><strong>Aziro<small>Senior Software Engineer</small></strong><time>Feb 2026 – Present</time></summary>
+        <p>I initiated and led the development of an automated backend test suite for Supermicro’s <a href="https://www.supermicro.com/en/solutions/management-software/scac">SuperCloud Automation Center</a>. I integrated it into the CI/CD pipeline to catch regressions in PXE, Kubernetes, Confluent, and NVIDIA components before they reach production.</p>
+      </details>
+      <details open>
+        <summary><b class="logo chain">iC</b><strong>IntegriChain<small>Senior Software Engineer</small></strong><time>Aug 2024 – Jan 2026</time></summary>
+        <p>I built an AI tool that uses a large language model to summarize AWS logs, helping engineers spot bugs faster. I also saved intermediate results to cut a data feed’s runtime from 30 minutes to 10 and added access controls and audit trails for invoice adjustments.</p>
+      </details>
+      <details open>
+        <summary><b class="logo saara">S</b><strong>Saara Inc.<small>Software Development Engineer</small></strong><time>May 2022 – Aug 2024</time></summary>
+        <p>I developed the AI shopping assistant and tailored its prompts to e-commerce questions. I also built a real-time Kafka campaign engine that increased engagement by 15% across email, WhatsApp, and SMS, and a loyalty program that half of merchants adopted.</p>
+      </details>
+      <details>
+        <summary><b class="logo juspay">J</b><strong>Juspay Technologies<small>Technical Product Analyst</small></strong><time>Aug 2021 – Apr 2022</time></summary>
+        <p>I integrated the Citrus and CRED payment gateways into systems processing over 10,000 transactions daily. Adding audit logs to track refunds reduced merchant support tickets by 20%.</p>
+      </details>
+      <details>
+        <summary><b class="logo trackier">T</b><strong>Trackier<small>Software Developer Intern</small></strong><time>Jul 2019 – Aug 2019</time></summary>
+        <p>I built a Python and Node.js monitoring system with automated alerts for over 50 AWS servers and wrote a script to monitor more than 20 external endpoints.</p>
+      </details>
+    </section>
 
-    <div id="about">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-4">
-                    <h2 class="heading">About Me</h2>
-                </div>
-                <div class="col-md-8">
-                    <p>
-                        I 
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- End #about -->
-
-    <div id="experience" class="background-alt">
-        <h2 class="heading">Experience</h2>
-        <div id="experience-timeline">
-            <div data-date="February 2020 – April 2020">
-                <h3>Crio.do</h3>
-                <h4>Backend Developer Intern</h4>
-                <p>
-                    Developed tools to automatically analye performance of QBox which is a secure file-sharing service. Learned OS concepts, Networking concepts and coderefactoring
-                </p>
-            </div>
-
-            <div data-date="July 2019 – August 2019">
-                <h3>Cloud Stuff</h3>
-                <h4>Software Engineering Intern</h4>
-                <p>
-                    Created script to automate monitoring of website. Develped a bot that runs on each server and send notification if any server disk exceed a perticular limit . Wrote and test API endpoints and documentation for Trackier tool that tracks ad conversion.Learned How to automate differnt tasks using Appscript and write API for software
-                </p>
-            </div>
-
-            <div data-date="March 2019">
-                <h3>hackNSUT(Hackathon)</h3>
-                <h4>Fuel Hook</h4>
-                <p>
-                    Design and developed a fuel monitoring system with web UI for display in order to minimise fuel related scam. Our team project was ranked in top 10 amang 60 teams. Learned about hardware and Honed presentation skills and working in team setting.
-                </p>
-            </div>
-        </div>
-    </div>
-    <!-- End #experience -->
-
-    <div id="education">
-        <h2 class="heading">Education</h2>
-        <div class="education-block">
-            <h3>Amity School of Engineering and Technology</h3>
-            <span class="education-date">July 2017 - July 2021</span>
-            <h4>Bachelor of Technology in Information Technology</h4>
-            <p>
-                CGPA:7.2/10
-            </p>
-            <ul>
-                <li>
-                    Activities & Socities: IEE,ICEL ASET
-                </li>
-                <li>
-                    Participated in 6th Privacy and Security Symposium 2018
-                </li>
-                <li>
-                    Selected as top 5 team from college for Smart India Hackathon.
-                </li>
-            </ul>
-        </div>
-        <!-- End .education-block -->
-
-        <div class="education-block">
-            <h3>Spring Meadows Public School</h3>
-            <span class="education-date">june 2015 - june 2017</span>
-            <h4>High School</h4>
-            <p>
-                XIIth Percentage: 77.0% 
-            </p>
-            <p>  
-                Xth GPA: 7.6/10
-            </p>
-            <ul>
-                <li>
-                    Participated in NASA Astronomy olympiad(NAO)
-                </li>
-                <li>
-                    HDFC Bank Meritus Scholarship: Gold Certificate
-                </li>
-                <li>
-                    Max Newyork life insurance Scholarship : Third Price
-                </li>
-            </ul>
-        </div>
-        <!-- End .education-block -->
-    </div>
-    <!-- End #education -->
-
-    <div id="projects" class="background-alt">
-        <h2 class="heading">Projects</h2>
-        <div class="container">
-            <div class="row">
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/project.jpg" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Cloud Instance Monitor</h3>
-                        <p>
-                            An application that monitors system and notifies user if anything went wrong application can run on any cloud platform
-                        </p>
-                        <a href="https://github.com/akashraj98/Cloud-instance-health-monitor">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/project.jpg" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Twitter Hate Speech Detector</h3>
-                        <p>
-                            Develped an application that detects hateful users on twitter. Detection is done base on number of hate words in tweet of user. Application can tell percentage of hate on a topic in twitter
-                        </p>
-                        <a href="https://github.com/vishnu0179/HateSpeechRecognition">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-            </div>
-        </div>
-    </div>
-   
-
-    <div id="skills">
-        <h2 class="heading">Skills</h2>
-        <ul>
-            <li>JavaScript</li>
-            <li>Python</li>
-            <li>Numpy</li>
-            <li>Node.js</li>
-            <li>Git</li>
-            <li>AppScript</li>
-            <li>Linux</li>
-            <li>PL/SQL</li>
-            <li>C#</li>
-            <li>C++</li>
-            <li>Rest API</li>
-            <li>CodeRefactoring/li>
-            <li>Pandas</li>
-            <li>Go</li>
-        </ul>
-    </div>
-    <!-- End #skills -->
-
-    <div id="contact">
-        <h2>Get in Touch</h2>
-        <div id="contact-form">
-            <form method="POST" action="https://formspree.io/email@email.com">
-                <input type="hidden" name="_subject" value="Contact request from personal website" />
-                <input type="email" name="_replyto" placeholder="Your email" required>
-                <textarea name="message" placeholder="Your message" required></textarea>
-                <button type="submit">Send</button>
-            </form>
-        </div>
-        <!-- End #contact-form -->
-    </div>
-    <!-- End #contact -->
-
-    <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-5 copyright">
-                    <p>
-                        Copyright &copy; 2020 YOUR NAME
-                    </p>
-                </div>
-                <div class="col-sm-2 top">
-                    <span id="to-top">
-                        <i class="fa fa-chevron-up" aria-hidden="true"></i>
-                    </span>
-                </div>
-                <div class="col-sm-5 social">
-                    <ul>
-                        <li>
-                            <a href="https://github.com/akashraj98" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://linkedin.com/akashraj98" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://www.facebook.com/overclock21" target="_blank"><i class="fa fa-facebook" aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://twitter.com/akashraj98" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <!-- End footer -->
-
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-    <script src="js/scripts.min.js"></script>
+    <section id="skills" class="wrap block">
+      <h2>Skills<span>.</span></h2>
+      <dl>
+        <dt>Languages</dt><dd>Python, TypeScript, JavaScript, SQL, Java</dd>
+        <dt>Backend</dt><dd>Django, Flask, Node.js, Express, Kafka, Celery, SQLAlchemy, Pytest</dd>
+        <dt>Generative AI</dt><dd>OpenAI API, LangChain, retrieval-augmented generation (RAG), prompt engineering</dd>
+        <dt>Databases</dt><dd>PostgreSQL, Redis, MongoDB, MySQL, Pinecone, Chroma</dd>
+        <dt>Cloud &amp; DevOps</dt><dd>AWS, Azure, Docker, Kubernetes, Jenkins, Linux</dd>
+        <dt>Frontend &amp; mobile</dt><dd>React, React Native, Tailwind CSS</dd>
+      </dl>
+      <h3>Recognition</h3>
+      <p>IntegriChain Values Award · 2025<br>Top 5 of 80 teams at HackNSUT · 2019</p>
+      <h3>Education</h3>
+      <p>B.Tech. in Information Technology<br>Guru Gobind Singh Indraprastha University, Delhi · 2017–2021</p>
+    </section>
+    <section id="contact">
+      <div class="wrap block">
+        <h2>Get in touch<span>.</span></h2>
+        <p>I’m open to senior engineering roles in backend systems, data infrastructure, and applied AI.</p>
+        <a class="email" href="mailto:akashraj7713@gmail.com">akashraj7713@gmail.com <svg><use href="#arrow"/></svg></a>
+        <footer>
+          <a href="https://github.com/akashraj98">GitHub</a>
+          <a href="https://www.linkedin.com/in/akashraj98">LinkedIn</a>
+          <a href="#about">Back to top ↑</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+  <dialog id="shop" aria-labelledby="shop-title">
+    <form method="dialog"><button aria-label="Close">×</button></form>
+    <div class="label">Saara Inc. · Applied AI</div>
+    <h3 id="shop-title">How the shopping assistant works</h3>
+    <p>I used retrieval-augmented generation (RAG) to give the language model relevant store information for each question.</p>
+    <ol>
+      <li><b>Shopper question</b>A shopper asks a question, such as whether they can return a jacket.</li>
+      <li><b>Context retrieval</b>My LangChain backend searches Pinecone for relevant information, such as the store’s return policy.</li>
+      <li><b>Answer generation</b>I designed prompts that combine the question and retrieved context. The OpenAI API generates a response for the shopper.</li>
+    </ol>
+    <small>The jacket and return policy are illustrative examples.</small>
+  </dialog>
+  <dialog id="logs" aria-labelledby="logs-title">
+    <form method="dialog"><button aria-label="Close">×</button></form>
+    <div class="label">IntegriChain · AI for developers</div>
+    <h3 id="logs-title">From logs to a debugging lead</h3>
+    <p>I built a summarization tool to help engineers make sense of long AWS logs and find bugs faster.</p>
+    <ol>
+      <li><b>AWS log entries</b>In this example, an order request fails with a gateway timeout. Two retries also time out.</li>
+      <li><b>LLM summary</b>I wrote prompts to turn the raw events into a short description of what happened.</li>
+      <li><b>Engineer review</b>The summary gives the engineer a starting point. Here, they could check the orders service around the first timeout.</li>
+    </ol>
+    <small>The log entries and incident are illustrative examples.</small>
+  </dialog>
 </body>
-
 </html>
