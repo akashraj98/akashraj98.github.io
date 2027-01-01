@@ -1,2 +1,2 @@
 
-http://akashraj.live/
+http://akashraj.online/
